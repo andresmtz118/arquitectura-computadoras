@@ -1,0 +1,97 @@
+/* ---- PALETA USADA ----
+   #F5EEDC  → Beige claro (fondo principal)
+   #EAD7C3  → Crema (tarjetas)
+   #C9A66B  → Dorado suave
+   #8B6F47  → Café claro
+   #5C4732  → Café oscuro (texto y barra)
+-------------------------- */
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: #F5EEDC;      /* Beige suave */
+    color: #5C4732;          /* Café oscuro */
+}
+
+/* ---------- ENCABEZADO ---------- */
+header {
+    background: #8B6F47;     /* Café claro */
+    color: white;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+/* ---------- MENÚ ---------- */
+nav {
+    background: #5C4732;     /* Café oscuro elegante */
+}
+
+nav ul {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    list-style: none;
+    justify-content: center;
+}
+
+nav a {
+    padding: 15px 25px;
+    display: block;
+    color: #F5EEDC;          /* Beige claro */
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #C9A66B;     /* Dorado suave */
+    color: white;
+}
+
+/* ---------- CUERPO ---------- */
+main {
+    padding: 20px;
+}
+
+section {
+    background: #EAD7C3;     /* Crema */
+    padding: 25px;
+    margin: 20px auto;
+    border-radius: 12px;
+    max-width: 900px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: transform .3s;
+}
+
+section:hover {
+    transform: scale(1.01);
+}
+
+/* ---------- IMÁGENES ---------- */
+.imagen {
+    width: 100%;
+    border-radius: 12px;
+    margin: 15px 0;
+    border: 3px solid #C9A66B;     /* Borde dorado suave */
+}
+
+.pequeña {
+    width: 50%;
+    margin-left: 25%;
+}
+
+/* ---------- CONTROL DE VISIBILIDAD ---------- */
+.oculto {
+    display: none;
+}
+
+/* ---------- PIE DE PÁGINA ---------- */
+footer {
+    background: #8B6F47;      /* Café claro */
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    box-shadow: 0 -3px 10px rgba(0,0,0,0.2);
+}

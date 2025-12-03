@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arquitectura de Computadoras - ITS</title>
+    <link rel="stylesheet" href="Proyectocompu.css">
+</head>
+
+<body>
+    <header>
+        <h1>Arquitectura de Computadoras</h1>
+        <p>Instituto Tecnológico de Saltillo</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#" onclick="mostrarSeccion('unidad1')">Unidad 1</a></li>
+            <li><a href="#" onclick="mostrarSeccion('unidad2')">Unidad 2</a></li>
+            <li><a href="#" onclick="mostrarSeccion('unidad3')">Unidad 3</a></li>
+            <li><a href="#" onclick="mostrarSeccion('unidad4')">Unidad 4</a></li>
+            <li><a href="#" onclick="mostrarSeccion('unidad5')">Unidad 5</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <!-- ================== UNIDAD 1 ================== -->
+        <section id="unidad1" class="contenido oculto">
+            <h2>Unidad 1: Introducción a la Arquitectura de Computadoras</h2>
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Diagram_of_computer_architecture.svg"
+                 class="imagen" alt="Arquitectura básica de computadoras">
+
+            <p>
+                La arquitectura de computadoras estudia los componentes que conforman 
+                un sistema computacional y cómo interactúan entre sí.  
+                Incluye tanto la organización física del hardware como el diseño lógico.
+            </p>
+
+            <h3>Temas ampliados:</h3>
+            <ul>
+                <li>Evolución histórica de las computadoras.</li>
+                <li>Modelos clásicos como la Arquitectura Von Neumann.</li>
+                <li>Arquitectura Harvard y diferencias clave.</li>
+                <li>Componentes fundamentales: CPU, memoria, buses y E/S.</li>
+                <li>Sistemas embebidos y su arquitectura.</li>
+            </ul>
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Von_Neumann_Architecture.svg"
+                 class="imagen" alt="Arquitectura Von Neumann">
+        </section>
+
+        <!-- ================== UNIDAD 2 ================== -->
+        <section id="unidad2" class="contenido oculto">
+            <h2>Unidad 2: Estructura y Funcionamiento de la CPU</h2>
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/CPU_diagram.svg"
+                 class="imagen" alt="Diagrama CPU">
+
+            <p>
+                La Unidad Central de Procesamiento (CPU) ejecuta instrucciones 
+                de programas mediante el ciclo de instrucción, utilizando la ALU, 
+                la unidad de control y los registros internos.
+            </p>
+
+            <h3>Temas ampliados:</h3>
+            <ul>
+                <li>ALU: operaciones aritméticas y lógicas.</li>
+                <li>Unidad de Control cableada y microprogramada.</li>
+                <li>Buses internos: datos, direcciones y control.</li>
+                <li>Registros: IR, PC, AC, MAR, MDR.</li>
+                <li>Pipelines: etapas IF, ID, EX, MEM, WB.</li>
+            </ul>
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Pipeline_example.svg"
+                 class="imagen" alt="Pipeline CPU">
+        </section>
+
+        <!-- ================== UNIDAD 3 ================== -->
+        <section id="unidad3" class="contenido oculto">
+            <h2>Unidad 3: Memoria</h2>
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/79/Computer_memory_hierarchy.svg"
+                 class="imagen" alt="Jerarquía de memoria">
+
+            <p>
+                La memoria es un componente fundamental donde se almacenan datos 
+                e instrucciones. Está organizada jerárquicamente según velocidad 
+                y capacidad.
+            </p>
+
+            <h3>Temas ampliados:</h3>
+            <ul>
+                <li>Memoria principal: RAM, ROM, EEPROM.</li>
+                <li>Niveles de caché: L1, L2, L3.</li>
+                <li>Memoria secundaria: SSD, HDD.</li>
+                <li>Modos de acceso: secuencial, directo, aleatorio.</li>
+                <li>Manejo de direcciones y segmentación.</li>
+                <li>Memoria virtual y paginación.</li>
+            </ul>
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e9/Cache_memory.jpg"
+                 class="imagen" alt="Memoria caché">
+        </section>
+
+        <!-- ================== UNIDAD 4 ================== -->
+        <section id="unidad4" class="contenido oculto">
+            <h2>Unidad 4: Sistemas de Entrada/Salida</h2>
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Computer_system_bus.svg"
+                 class="imagen" alt="Buses del sistema">
+
+            <p>
+                El sistema de Entrada/Salida permite la comunicación entre la CPU 
+                y dispositivos externos como teclado, mouse, discos, pantallas, etc.
+            </p>
+
+            <h3>Temas ampliados:</h3>
+            <ul>
+                <li>Controladores de dispositivos.</li>
+                <li>Tipos de buses: PCI, USB, SATA.</li>
+                <li>Interrupciones: enmascarables, no enmascarables.</li>
+                <li>DMA (Acceso Directo a Memoria).</li>
+                <li>Métodos de transferencia: polling, interrupciones, DMA.</li>
+            </ul>
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/USB_icon.svg"
+                 class="imagen pequeña" alt="USB">
+        </section>
+
+        <!-- ================== UNIDAD 5 ================== -->
+        <section id="unidad5" class="contenido oculto">
+            <h2>Unidad 5: Arquitecturas Avanzadas</h2>
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Multi-core.svg"
+                 class="imagen" alt="Procesadores Multinúcleo">
+
+            <p>
+                Las arquitecturas avanzadas optimizan el rendimiento mediante 
+                paralelismo, múltiples núcleos y modelos eficientes de ejecución.
+            </p>
+
+            <h3>Temas ampliados:</h3>
+            <ul>
+                <li>Arquitecturas RISC vs CISC.</li>
+                <li>Procesadores multinúcleo.</li>
+                <li>Simd, MIMD y paralelismo.</li>
+                <li>GPU y computación masiva.</li>
+                <li>Arquitecturas superscalares.</li>
+                <li>Predicción de saltos.</li>
+            </ul>
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/RISC-V-logo.svg"
+                 class="imagen pequeña" alt="RISC-V">
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2025 - Andres Martinez Juarez | Arquitectura de Computadoras</p>
+    </footer>
+
+    <script>
+        function mostrarSeccion(id) {
+            const secciones = document.querySelectorAll('.contenido');
+            secciones.forEach(sec => sec.classList.add('oculto'));
+            document.getElementById(id).classList.remove('oculto');
+        }
+    </script>
+</body>
+
+</html>
